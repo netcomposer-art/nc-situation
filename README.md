@@ -1,3 +1,5 @@
+> **Moved.** This code now lives in [netcomposer-art/triki](https://github.com/netcomposer-art/triki/tree/main/packages/nc-situation) (`packages/nc-situation`). This repository is archived (read-only) and kept for its history.
+
 # nc-situation
 
 nc-situation was created by [Peter Semmelhack](https://psem.me/).
